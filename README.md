@@ -3,6 +3,11 @@
 Digital Marketing Agent helps small businesses and marketing teams turn a product photo or description into social media posts. It writes platform-specific copy in English or Bengali, lets a team refine it through chat, and gives a workspace owner the final say on what goes out, where, and when.
 
 **Supported platforms** · Facebook Pages, Instagram Professional accounts, and LinkedIn Company Pages
+### Project UI
+<img width="1577" height="935" alt="mar1" src="https://github.com/user-attachments/assets/6e3d36a2-4d68-4656-bdfa-065cd80d5049" />
+<img width="1402" height="921" alt="mar2" src="https://github.com/user-attachments/assets/c7c1647b-8fc3-413c-85c5-52a8f6efde84" />
+<img width="1427" height="884" alt="mar3" src="https://github.com/user-attachments/assets/f36e9d20-c6bb-444c-b967-f265599e0dd0" />
+<img width="1412" height="912" alt="mar4" src="https://github.com/user-attachments/assets/e125e071-7bd3-4e13-ad19-cd314f6b1c02" />
 
 ## What you can do
 
@@ -103,4 +108,4 @@ docker compose exec backend python manage.py test marketing
 
 If sign-in fails on a new installation, confirm the seed command completed and use the demo password that was set when the account was first created. If a job remains queued, check the worker and scheduler logs. Run `docker compose down` to stop the containers while keeping the local data volumes.
 
-On an already provisioned Windows workstation, you can also open **Tasks: Run Task** in VS Code and choose **Digital Marketing Agent: Start locally (Windows)**. This path uses the workstation’s existing Python, PostgreSQL, Node.js, Garnet, and .NET setup.
+
